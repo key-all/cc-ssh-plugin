@@ -1,0 +1,24 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# Node
+node_modules/
+ui/node_modules/
+
+# IDE
+.vscode/
+.idea/
+
+# QwenPaw runtime
+.qwenpaw/
+
+# Build artifacts
+dist/_temp_pkg/
+
+# OS
+.DS_Store
+Thumbs.db

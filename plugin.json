@@ -1,0 +1,19 @@
+{
+    "name": "CC SSH",
+    "version": "0.1.0",
+    "description": "CC SSH 远程执行工具 - 在 QwenPaw 聊天会话中建立 SSH 连接（支持跳板机），将 /CC 命令转发到远程终端执行，帮助开发者高效调试服务器、嵌入式设备或云端实例。",
+    "description_en": "CC SSH Remote Execution Tool - Establish SSH connections (with jump host support) within QwenPaw chat sessions. Forward /CC commands to remote terminals for efficient server debugging, embedded device management, and cloud instance operations.",
+    "author": "",
+    "homepage": "",
+    "license": "MIT",
+    "keywords": ["ssh", "remote", "terminal", "jump-host", "bastion", "devops"],
+    "category": "devops",
+    "entry": {
+        "backend": "remote/plugin.py",
+        "frontend": "ui/dist/index.js"
+    },
+    "commands": ["/CC"],
+    "permissions": ["network", "file_system"],
+    "min_qwenpaw_version": "2.0.0",
+    "supported_languages": ["zh", "en"]
+}

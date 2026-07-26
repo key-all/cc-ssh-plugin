@@ -1,0 +1,9 @@
+# CC SSH Plugin - Python 依赖
+# =============================================
+# paramiko:    SSHv2 协议实现，用于 SSH 连接、命令执行、跳板机隧道
+#              https://www.paramiko.org/
+# cryptography: 加密库，用于 AES 加密存储密码和私钥口令
+#              https://cryptography.io/
+# =============================================
+paramiko>=3.0.0
+cryptography>=41.0.0
